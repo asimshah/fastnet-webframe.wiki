@@ -1,1 +1,1 @@
-[[In-browser editing|aaa]]
+[[In-browser editing|Editing Pages]]
