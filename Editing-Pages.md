@@ -8,13 +8,13 @@ When such a member is logged in, a narrow dark grey strip appears at the top of 
 |![edit-exit](https://cloud.githubusercontent.com/assets/11847355/7432503/9a776172-f020-11e4-99b0-3534aed93625.jpg)|Click on the exit button to stop editing|
 
 
-
-
-
-
 ## Edit Mode ##
-During edit mode the editable panels (banner, left, centre and right) support a right click that will bring up a context menu. An editor for that panel can be opened using this context menu.
+During edit mode clicking on any of the panels will start the in-browser editor on that panel. The image below
+is of the centre panel in edit mode:
 
+![editor-wysiwyg](https://cloud.githubusercontent.com/assets/11847355/7432562/2816e836-f021-11e4-8793-6064ee6bf62b.jpg)
+
+Notice that the panel is surrounded with a border of red dashed and the editor tool bar is visible.
 
 
 
