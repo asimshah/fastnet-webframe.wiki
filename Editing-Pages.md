@@ -14,7 +14,9 @@ is of the centre panel in edit mode:
 
 ![editor-wysiwyg](https://cloud.githubusercontent.com/assets/11847355/7432562/2816e836-f021-11e4-8793-6064ee6bf62b.jpg)
 
-Notice that the panel is surrounded with a border of red dashed and the editor tool bar is visible.
+Notice that the panel is surrounded with a red dashed border and the editor tool bar is visible.
+
+**Note:** Side panels will only be editable if they belong to the page being shown in the centre panel.
 
 
 
