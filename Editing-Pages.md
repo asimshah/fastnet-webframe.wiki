@@ -2,6 +2,8 @@ In order to edit pages on the site, the visitor has to be registered member of t
 
 When such a member is logged in, a narrow dark grey strip appears above at the top of the site. Clicking anywhere on this strip will reveal the editor tool bar. The site is in editable mode whenever this tool bar is revealed. The tool bar can be closed by clicking on the close button on the tool bar - this also takes the site out of edit mode.
 
+![editor-greystrip](https://cloud.githubusercontent.com/assets/11847355/7430318/4c34cfa2-f009-11e4-9ec7-ef5dbf0ebe00.jpg)
+
 ## Edit Mode ##
 During edit mode the editable panels (banner, left, centre and right) support a right click that will bring up a context menu. An editor for that panel can be opened using this context menu.
 
