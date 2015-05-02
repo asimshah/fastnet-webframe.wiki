@@ -10,7 +10,7 @@ When such a member is logged in, a narrow dark grey strip appears at the top of 
 During edit mode clicking on any of the panels will start the in-browser editor on that panel. The image below
 is of the centre panel in edit mode:
 
-![editor-wysiwyg](https://cloud.githubusercontent.com/assets/11847355/7432562/2816e836-f021-11e4-8793-6064ee6bf62b.jpg)
+![tinymce-view](https://cloud.githubusercontent.com/assets/11847355/7440336/e2de2226-f0a6-11e4-8a55-ba38c2988853.JPG)
 
 Notice that the panel is surrounded with a red dashed border and the editor tool bar is visible.
 
