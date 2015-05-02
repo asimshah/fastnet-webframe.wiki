@@ -6,6 +6,7 @@ When such a member is logged in, a narrow dark grey strip appears at the top of 
 
 ![edit-mode](https://cloud.githubusercontent.com/assets/11847355/7440324/70983792-f0a6-11e4-9e14-3b94de80e813.jpg)
 
+[[Edit Mode|Edit Mode]]
 ## Edit Mode ##
 During edit mode clicking on any of the panels will start the in-browser editor on that panel. The image below
 is of the centre panel in edit mode:
