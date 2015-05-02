@@ -1,5 +1,5 @@
 {|
-|[[In-browser editing]
+|[[In-browser editing]]
 |-
-|[[Edit Mode]
+|[[Edit Mode]]
 |}
