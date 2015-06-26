@@ -2,4 +2,6 @@
 |[[Editing Pages]]
 |-
 |[[Edit Mode]]
+|-
+|[[Application Settings]]
 |}
