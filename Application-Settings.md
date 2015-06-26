@@ -1,0 +1,11 @@
+Key                         | Type       | Default           | Usage
+----------------------------|------------|-------------------|----------------
+ClientSideLog               | false      | false             | enable logging at the browser for diagnostics
+LegacyDataLoad              | bool       | false             | Load legacy data when creating a new database 
+Membership:EditablePassword | bool       | false             | allow password to be edited in membership (forces VisiblePassword to be true)
+MailEnabled                 | bool       | true              | Enables the sending of email from the site
+MailNonDeliveryRetryMax     | integer    | 5                 | Number of times email delivery will be attempted
+MailRedirectAddress         | string     | null              | If set to am email address, all mail will be redirected to this address
+MinimumPasswordLength       | 6          | integer           | used when registering/creating new members
+RequireComplexPassword      | bool       | false             | require letter, number, capital and punctuation in the password
+VisiblePassword             | bool       | false             | a plain text version of the password is also saved
