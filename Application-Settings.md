@@ -11,7 +11,8 @@ MailNonDeliveryRetryMax     | integer    | 5                 | Number of times e
 MailRedirectAddress         | string     | null              | If set to am email address, all mail will be redirected to this address
 MinimumPasswordLength       | 6          | integer           | used when registering/creating new members
 RequireComplexPassword      | bool       | false             | require letter, number, capital and punctuation in the password
-SaveDocumentsToDisk         | bool       | false             | Save a copy of the page to disk as each page is created/modified
+SaveUploadsToDisk           | bool       | false             | Save a copy of each uploaded file to disk
+TraceFileUploads            | bool       | false             | Trace file uploads
 TraceSidePages              | bool       | false             | trace the discovery of side page content to the log file
 VisiblePassword             | bool       | false             | a plain text version of the password is also saved
 
