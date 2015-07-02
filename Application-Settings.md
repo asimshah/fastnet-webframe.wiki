@@ -15,4 +15,5 @@ SaveUploadsToDisk           | bool       | false             | Save a copy of ea
 TraceFileUploads            | bool       | false             | Trace file uploads
 TraceSidePages              | bool       | false             | trace the discovery of side page content to the log file
 VisiblePassword             | bool       | false             | a plain text version of the password is also saved
+TraceAccess                 | bool       | false             | log access discovery
 
